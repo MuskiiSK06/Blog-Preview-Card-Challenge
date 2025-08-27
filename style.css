@@ -1,0 +1,126 @@
+:root{
+    --clr-Yellow: hsl(47, 88%, 63%);
+    --clr-White: hsl(0, 0%, 100%);
+    --clr-Gray-500: hsl(0, 0%, 42%);
+    --clr-Gray-950: hsl(0, 0%, 7%);
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Figtree";
+}
+
+/* body layout style */
+
+body{
+    background-color: var(--clr-Yellow);
+}
+
+/* card content style */
+
+.card-wrapper{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    max-width: 365px;
+    margin: 0 auto;
+    padding: 14px;
+    border-radius: 15px;
+    background-color: var(--clr-White);
+    border: 1px solid var(--clr-Gray-950);
+    box-shadow: 8px 8px var(--clr-Gray-950);
+}
+
+/* card content layout */
+
+.card-img{
+    width: 100%;
+    border-radius: 15px;
+}
+
+.card-content{
+    padding: 20px 0 10px 0;
+}
+
+.card-content .subject{
+    display: inline;
+    padding: 8px 12px;
+    border-radius: 5px;
+    background-color: var(--clr-Yellow);
+    font-weight: 800;
+}
+
+.card-content .date{
+    color: var(--clr-Gray-900);
+    margin: 20px 0 10px 0;
+}
+
+.card-content h1{
+    margin-bottom: 10px;
+}
+
+.card-content .para{
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--clr-Gray-500);
+    margin-bottom: 20px;
+}
+
+/* user section layout style */
+
+.user-section{
+    display: flex;
+    align-items: center;
+}
+
+.user-section .avatar-img{
+    height: 40px;
+    width: 40px;
+}
+
+.user-section .user-name{
+    margin-left: 10px;
+    font-weight: 800;
+}
+
+/* Attribution styles */
+
+.attribution { 
+    font-size: 11px;
+    text-align: center; 
+}
+
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
+
+/* responsive design styles */
+
+@media (min-width: 375px) {
+    .card-wrapper{
+        padding: 20px;
+    }
+    .card{
+        margin: 0 auto;
+        padding: 18px;
+        width: 100%;
+    }
+    .card-content .date{
+        font-size: 14px;
+    }
+    .card-content h1{
+        font-size: 20px;
+    }
+    .card-content .para{
+        font-size: 14px;
+    }
+    .user-section .user-name{
+        font-size: 14px;
+    }
+}

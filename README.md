@@ -6,7 +6,6 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor](https
 
 - [Overview](#overview)
   - [The challenge](#the-challenge)
-  - [Screenshot](#screenshot)
   - [Links](#links)
 - [My process](#my-process)
   - [Built with](#built-with)
@@ -25,15 +24,10 @@ This project is a Blog Preview Card built with HTML and CSS. It displays a blog 
 The challenge is to build a responsive blog preview card using **HTML** and **CSS**. The card should look good on both desktop and mobile devices, with proper layout, spacing, and hover effects.
 
 
-### Screenshot
-
-![](./design)
-
-
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: (https://www.frontendmentor.io/solutions/blog-preview-card-using-html-css-P4gSTnFyx-)
+- Live Site URL: ( https://muskiisk06.github.io/Blog-Preview-Card-Challenge/)
 
 ## My process
 
@@ -57,7 +51,7 @@ I want to keep improving my responsive design skills and explore more advanced C
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
+- Website - ( https://muskiisk06.github.io/Blog-Preview-Card-Challenge/)
 - Frontend Mentor - [@MuskiiSK06](https://www.frontendmentor.io/profile/MuskiiSK06)
 
 

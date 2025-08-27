@@ -34,7 +34,13 @@ body{
     border-radius: 15px;
     background-color: var(--clr-White);
     border: 1px solid var(--clr-Gray-950);
+    transition: box-shadow 0.2s, scale 0.3s;
+    cursor: pointer;
+}
+
+.card:hover{
     box-shadow: 8px 8px var(--clr-Gray-950);
+    scale: 1.02;
 }
 
 /* card content layout */
@@ -54,6 +60,10 @@ body{
     border-radius: 5px;
     background-color: var(--clr-Yellow);
     font-weight: 800;
+}
+
+.card-content .subject:hover{
+    background-color: hsl(47, 81%, 69%);
 }
 
 .card-content .date{
